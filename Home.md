@@ -14,7 +14,7 @@ De fabriek produceert het meeste energie maar is ook het natuur onvriendelijkst.
 In de loop van het spel loop je tegen allerlei problemen aan om je land uit  te breiden en deze problemen moet je op een zo natuurvriendelijke manier proberen op te lossen, ook al lukt dit natuurlijk niet altijd.
 Succes!
 
-
+![](         1rd-GameDev/Game/gridvoorbeeld.PNG       )
 
 
 
