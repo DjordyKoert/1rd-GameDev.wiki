@@ -5,6 +5,6 @@ Wij (Djordy, Dave, Aron en Koen) zijn daarom dus een game aan het maken die de g
 De speler krijgt een speelveld voor zich wat bestaat uit een grid-systeem zoals het plaatje hier onder.
 ![](http://geology.isu.edu/wapi/geostac/Field_Exercise/topomaps/images/grid2.gif)
 In elk van deze vakjes worden random landschappen gegenereerd waardoor de spelers ervaring telkens anders is, dit gaat er ongeveer als volgt uit zien:
-![](C:\Users\koen3\OneDrive\Bureaublad\picsWiki\gridvoorbeeld.PNG)
+
 
 
