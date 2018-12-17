@@ -7,6 +7,7 @@ De speler krijgt een speelveld voor zich wat bestaat uit een grid-systeem zoals 
 ![](http://geology.isu.edu/wapi/geostac/Field_Exercise/topomaps/images/grid2.gif)
 
 In elk van deze vakjes worden random landschappen gegenereerd waardoor de ervaring van de speler telkens anders is. 
+![](https://photos.google.com/photo/AF1QipP4LKEsHgDQ_9SIKrBQvVyqWKNH6dHAEyZvfdXy)
 
 
 
