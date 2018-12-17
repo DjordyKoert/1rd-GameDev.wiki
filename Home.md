@@ -7,7 +7,7 @@ De speler krijgt een speelveld voor zich wat bestaat uit een grid-systeem zoals 
 ![](http://geology.isu.edu/wapi/geostac/Field_Exercise/topomaps/images/grid2.gif)
 
 In elk van deze vakjes worden random landschappen gegenereerd waardoor de ervaring van de speler telkens anders is. 
-![](https://photos.google.com/photo/AF1QipP4LKEsHgDQ_9SIKrBQvVyqWKNH6dHAEyZvfdXy)
+`<a href="https://ibb.co/NTQpZnK"><img src="https://i.ibb.co/MBWpM57/gridvoorbeeld.png" alt="gridvoorbeeld" border="0"></a><br /><a target='_blank' href='https://movieplotholes.com/jurassic-park'>lex in jurassic park</a><br />`
 
 
 
