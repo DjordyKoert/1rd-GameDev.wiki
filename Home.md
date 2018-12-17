@@ -7,7 +7,16 @@ De speler krijgt een speelveld voor zich wat bestaat uit een grid-systeem zoals 
 ![](http://geology.isu.edu/wapi/geostac/Field_Exercise/topomaps/images/grid2.gif)
 
 In elk van deze vakjes worden random landschappen gegenereerd waardoor de ervaring van de speler telkens anders is. 
-![](https://ibb.co/NTQpZnK)
+Je start in het spel met één huis op een random plek in het speelveld. Vanuit deze plek moet je proberen je land uit te breiden. Maar je loopt op het begin tegen een probleem op. Namelijk dat je niet genoeg energie hebt om jezelf te verzorgen.
+Je krijgt daardoor dus een keuze voorgeschoteld, ga je dit probleem oplossen op een natuur vriendelijke of natuur onvriendelijke manier. Je kunt kiezen tussen het bouwen van een fabriek of een windmolen om energie op te wekken.
+De fabriek produceert het meeste energie maar is ook het natuur onvriendelijkst. Daarnaast heb je ook de keuze om een windmolen te bouwen. Deze is natuurvriendelijker maar kost veel geld en wekt niet zoveel stroom op als de fabriek.
+In de loop van het spel loop je tegen allerlei problemen aan om je land uit  te breiden en deze problemen moet je op een zo natuurvriendelijke manier proberen op te lossen, ook al lukt dit natuurlijk niet altijd.
+Succes!
+
+
+
+
+
 
 
 
