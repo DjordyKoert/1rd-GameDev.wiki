@@ -8,7 +8,7 @@ De speler krijgt een speelveld voor zich wat bestaat uit een grid-systeem zoals 
 
 In elk van deze vakjes worden random landschappen gegenereerd waardoor de ervaring van de speler telkens anders is. 
 Dit gaat er als volgt uit zien.
-![](https://imgur.com/a/G5h9ACf)
+![](https://imgur.com/f5fdjVQ)
 
 
 
