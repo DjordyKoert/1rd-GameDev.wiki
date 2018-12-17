@@ -17,7 +17,7 @@ Succes!
 
 
 
-
+[UML Diagram](https://imgur.com/a/mZYzrfZ)
 
 
 
