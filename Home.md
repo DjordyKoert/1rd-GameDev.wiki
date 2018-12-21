@@ -17,7 +17,7 @@ Succes!
 
 
 
-[UML Diagram Sprint 2](https://imgur.com/a/mZYzrfZ)
+[UML Diagram Sprint 1](https://imgur.com/a/mZYzrfZ)
 
 [UML Diagram Sprint 2](https://imgur.com/a/krC6BTv)
 
